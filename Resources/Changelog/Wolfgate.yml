@@ -12666,3 +12666,32 @@ Entries:
   id: 100772
   time: '2026-12-16T19:10:20.0000000+00:00'
   url: https://github.com/VanguardControl/Wolfgate/pull/1159
+- author: Rayforx
+  changes:
+    - type: Tweak
+      message: Tether prices
+  id: 100773
+  time: '2026-12-16T21:07:18.0000000+00:00'
+  url: https://github.com/VanguardControl/Wolfgate/pull/1165
+- author: Happyowl93
+  changes:
+    - type: Fix
+      message: Rain now extinguishes exposed fires and burning mobs on planets.
+    - type: Fix
+      message: Fixed fires persisting indefinitely under certain conditions.
+    - type: Fix
+      message: Standing in fire now continuously builds fire stacks.
+    - type: Tweak
+      message: Increased damage from lower fire stacks.
+  id: 100774
+  time: '2026-12-16T21:11:01.0000000+00:00'
+  url: https://github.com/VanguardControl/Wolfgate/pull/1164
+- author: Stalkeros2
+  changes:
+    - type: Add
+      message: >-
+        ND, whoever that might be, has began its rollout of X/F-11 Strike Wyvern
+        fighter-interceptor platforms across the Federation space force.
+  id: 100775
+  time: '2026-12-16T22:17:03.0000000+00:00'
+  url: https://github.com/VanguardControl/Wolfgate/pull/1082
