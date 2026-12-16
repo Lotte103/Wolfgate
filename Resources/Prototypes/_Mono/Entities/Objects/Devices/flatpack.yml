@@ -19,7 +19,7 @@
   parent: BaseFlatpack
   id: TurretFlareFlatpack
   name: GS-002 Sunny flatpack
-  description: A flatpack used for constructing a Sunny flare system. For use on ultralight ballistic hardpoints.
+  description: A flatpack used for constructing a Sunny flare system. For use on superlight ballistic hardpoints.
   components:
   - type: Flatpack
     entity: WeaponTurretFlare
